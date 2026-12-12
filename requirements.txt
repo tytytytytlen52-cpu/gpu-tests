@@ -4,3 +4,5 @@ transformers
 accelerate
 imageio[ffmpeg]
 sentencepiece
+bitsandbytes
+protobuf>=7.36.1
